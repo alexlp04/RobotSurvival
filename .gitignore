@@ -1,0 +1,45 @@
+# --- Unity: Archivos temporales y carpetas de caché ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+/[Aa]ssets/AssetStoreTools*
+
+# --- Archivos generados por Visual Studio / IDEs ---
+.vs/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# --- Unity: Archivos de usuario y configuración local ---
+UserSettings/
+.plastic/
+.utmp/
+
+# --- Otros archivos de sistema ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Extensiones de paquetes y compilación ---
+*.apk
+*.unitypackage
+*.bundle
+
+# --- Ignorar carpetas de resultados de pruebas ---
+/[Aa]ssets/Plugins/Editor/JetBrains*
